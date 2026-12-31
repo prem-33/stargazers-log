@@ -2,13 +2,24 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Stargazers log</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
-    <ul id="starred"></ul>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">My GitHub activity</p>
+        <h1>Stargazers log</h1>
+        <p class="intro">A log of the repositories I've starred.</p>
+      </header>
+      <section aria-labelledby="log-heading">
+        <h2 id="log-heading" class="visually-hidden">Starred repositories</h2>
+        <ul id="starred" class="repository-list" aria-live="polite">
+          <li class="loading">Loading repositories...</li>
+        </ul>
+      </section>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
